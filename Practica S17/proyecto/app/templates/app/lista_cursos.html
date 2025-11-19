@@ -1,0 +1,14 @@
+<h1>Lista de Cursos</h1>
+<table border="1">
+    <tr>
+        <th>Nombre</th>
+        <th>Docente</th>
+    </tr>
+    {% for c in cursos %}
+    <tr>
+        <td>{{ c.nombre }}</td>
+        <td>{{ c.docente }}</td>
+    </tr>
+    {% endfor %}
+</table>
+<a href="/cursos/agregar/">Agregar Curso</a>
